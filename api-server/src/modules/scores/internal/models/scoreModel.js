@@ -19,7 +19,7 @@ const scoreSchema = new Schema({
 
 }, { timestamps: true });
 
-scoreSchema.index({ userId: 1, gameId: 1 }); // for looking up a user score in a specifc G
+scoreSchema.index({ userId: 1, gameId: 1 }); // for looking up a user score in a specific G
 scoreSchema.index({ gameId: 1, value: -1 }); // for leaderboard queries from MongoDB
 scoreSchema.index({ createdAt: -1 }); // for reports filtering by period
 
