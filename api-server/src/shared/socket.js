@@ -17,7 +17,7 @@ export function initSocket(server) {
 }
 
 export function broadcast(event, data) {
-    if (!was) {
+    if (!wss) {
         console.warn("WebSocket server not initialized. Chief 🫡")
         return;
     }
